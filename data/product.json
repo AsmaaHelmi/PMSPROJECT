@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "laptop",
+        "price": "25000",
+        "desc": "corei7",
+        "img": "web.jpeg"
+    },
+    {
+        "id": 2,
+        "name": "camera",
+        "price": "2500",
+        "desc": "camera for video call",
+        "img": "camera.jpeg"
+    },
+    {
+        "id": 3,
+        "name": "mouse",
+        "price": "800",
+        "desc": "wireless mouse",
+        "img": "mouse.jpeg"
+    },
+    {
+        "id": 4,
+        "name": "speakers",
+        "price": "2700",
+        "desc": "speakers with good sound",
+        "img": "speaker.jpeg"
+    },
+    {
+        "id": 5,
+        "name": "printer",
+        "price": "15000",
+        "desc": "printer",
+        "img": "printer.jpeg"
+    },
+    {
+        "id": 6,
+        "name": "screen",
+        "price": "13000",
+        "desc": "60 inch",
+        "img": "screen.jpeg"
+    }
+]

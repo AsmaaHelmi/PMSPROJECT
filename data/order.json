@@ -1,0 +1,28 @@
+[
+    
+    {
+        "id": "69b42952912fd",
+        "name": "salma",
+        "email": "salma@gmail.com",
+        "phone": "01033053370",
+        "address": "egypt",
+        "items": [
+            {
+                "id": 5,
+                "name": "printer",
+                "price": "15000",
+                "quantity": 1,
+                "subtotal": 15000
+            },
+            {
+                "id": 2,
+                "name": "camera",
+                "price": "2500",
+                "quantity": 1,
+                "subtotal": 2500
+            }
+        ],
+        "total": 17500,
+        "date": "2026-03-13 16:12:18"
+    }
+]
